@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**AniketSingh587/AniketSingh587** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aniket Singh 👋
 
-Here are some ideas to get you started:
+Aspiring Software Developer | Python | AI & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Computer Science & Engineering — Galgotias University
+
+## About Me
+- Interested in Software Development and Artificial Intelligence.
+- Learning Python and Data Structures & Algorithms.
+- Building practical projects to strengthen my development skills.
+- Exploring Machine Learning and Deep Learning.
+
+## Technical Skills
+- Python
+- TensorFlow
+- Flask
+- Machine Learning
+- Deep Learning
+- Microsoft Excel
+
+## Featured Project
+
+### CardioPredict AI
+Deep Learning-powered cardiovascular disease risk prediction with Explainable AI.
+
+Technologies:
+Python | TensorFlow | Flask
+
+## Currently Learning
+- Python Programming
+- Data Structures & Algorithms
+- Software Development
+- Machine Learning
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/aniketkumar1883
